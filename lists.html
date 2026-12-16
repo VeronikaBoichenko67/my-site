@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pattaya&display=swap');
+body{
+    background-color: lightcyan;
+}
+p{
+    font-size: 50px;
+    color: blue;
+    background-color: yellow;
+    font-family: "Pattaya", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+ul, ol, dl{
+    font-size: 24px;
+    color: blue;
+}
+.l1 li{
+    padding-left: 16px;
+}
+ol{
+    margin-left: 150px;
+}
+@counter-style blacknwhite {
+  system: cyclic;
+  symbols: ◆ ◇;
+  suffix: " ";
+}
+
+ul.l2 {
+  list-style: blacknwhite;
+}
+@counter-style emoji {
+  system: cyclic;
+  symbols: 😀 👻 👽 👾 🤖 🎃 😹  👀 🐮;
+  suffix: " ";
+}
+
+ul.l3 {
+  list-style: emoji;
+}
+@counter-style lower-ukrainian {
+system: alphabetic;
+symbols: '\430' '\431' '\432' '\433' '\434' '\435' '\454' '\436' '\437' '\438' '\456' '\43A' '\43B' '\43C' '\43D' '\43E' '\43F' '\440' '\441' '\442' '\443' '\444' '\445' '\446' '\447' '\448' '\44E' '\44F';
+/* symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'є' 'ж' 'з' 'и' 'і' 'к' 'л' 'м' 'н' 'о' 'п' 'р' 'с' 'т' 'у' 'ф' 'х' 'ц' 'ч' 'ш' 'ю' 'я'; */
+suffix: ') ';
+prefix: '(';
+}
+.l4{
+    list-style: lower-ukrainian;
+}
+.ls li::marker{
+color: blueviolet;
+font-size: 1.2em;
+}
+
+.l5{
+    margin-left: 50px;
+}
+    </style>
+    <link rel="stylesheet" href="css/lists.css">
+</head>
+<body>
+    <p>Ми вивчаємо роботу зі списками</p>
+    <ul>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+     <ul style="list-style-type: square;" class="ls">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul style="list-style-type: circle;">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul style="list-style-type: '\1F44D';" class="l1">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul style="list-style-type: '\1F996';" class="l1">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul style="list-style-type: '🦂';" class="l1">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ol>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol start="88">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol reversed>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol style="list-style-type: arabic-indic;">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol style="list-style-type: upper-roman;">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol style="list-style-type: upper-roman;" start="1995">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol style="list-style-type: lower-latin;" start="88">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ol style="list-style-type: lower-greek;" start="1">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ul class="l2">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul class="l3">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ol class="l4">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ol>
+    <ul style="list-style-image: url('image/nose.png');" class="l5">
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Java</li>
+        <li>PHP</li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>Go</li>
+        <li>Ruby</li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <ul>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>
+        <ul>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+       
+    </ul>
+       </li>
+        <li>C++</li>
+        <li>Kotlin</li>
+        <li>
+        <ul>
+        
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+        </li>
+        <li>Swift</li>
+        <li>Rust</li>
+        <li>Shell</li>
+        <li>Pascal</li>
+        <li>Delphi</li>
+    </ul>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Мова розмітки гіпертексту</dd>
+        <dd>HyperText Markup Language</dd>
+    </dl>
+</body>
+</html>
